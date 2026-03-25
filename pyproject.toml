@@ -1,0 +1,15 @@
+[project]
+name = "zed-file-icons"
+version = "1.0.0"
+description = "2000+ file and folder icons for Zed, ported from the popular file-icons/vscode theme."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "brotli>=1.2.0",
+    "fonttools>=4.62.1",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.58.0",
+]

@@ -1,0 +1,10 @@
+vendor/
+cache/
+fonts/
+test_base.html
+test_report.html
+test_ai_report.json
+mapping.json
+.venv
+.python-version
+uv.lock
